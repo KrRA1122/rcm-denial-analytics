@@ -1,0 +1,116 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><title>The $41.6M Question: RCM Denial Story</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#eef1f7;--ink:#1d2228;--mute:#6a727c;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0b0e12;--ink:#e8eaed;--mute:#9aa3ad}}
+:root[data-theme="dark"]{--bg:#0b0e12;--ink:#e8eaed;--mute:#9aa3ad}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 'Public Sans',system-ui,sans-serif}
+main{max-width:1100px;margin:0 auto;padding:18px 14px 30px}.top{display:flex;justify-content:space-between;align-items:baseline;gap:10px;margin-bottom:10px}.top b{font-size:15px}.top span{font-size:12px;color:var(--mute)}
+.stage{position:relative;overflow:hidden;border-radius:16px;aspect-ratio:16/9;min-height:600px;color:#e6f0ff;background:linear-gradient(rgba(80,140,255,.055) 1px,transparent 1px) 0 0/46px 46px,linear-gradient(90deg,rgba(80,140,255,.055) 1px,transparent 1px) 0 0/46px 46px,radial-gradient(ellipse at 50% 50%,#0a2a63 0%,#041331 52%,#020610 100%);box-shadow:0 12px 40px rgba(10,30,90,.35)}
+canvas{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;z-index:1}
+.hdr{position:absolute;z-index:3;top:3.2%;left:50%;transform:translateX(-50%);width:44%;text-align:center}
+.k{font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:#7fb2ff;margin-bottom:4px}h1{font-size:clamp(18px,2.5vw,28px);line-height:1.15;margin:0;font-weight:800}
+#sigs{position:absolute;inset:0;z-index:3;pointer-events:none}
+.sig{position:absolute;display:flex;align-items:center;gap:11px;transform:translate(-100%,-50%);white-space:nowrap;opacity:.5;transition:opacity .6s}
+.sig span{font-size:12.5px;letter-spacing:.1em;text-transform:uppercase;color:#b4cdf8}.sig.on{opacity:1}.sig.on span{color:#fff}
+.sig s{width:34px;height:34px;border-radius:50%;background:rgba(14,44,100,.9);border:1px solid rgba(110,180,255,.55);display:grid;place-items:center;font-size:14px;text-decoration:none;transition:.6s;flex:none}
+.sig.on s{background:#1d5be0;box-shadow:0 0 18px 4px rgba(70,160,255,.7)}
+.gl{position:absolute;z-index:3;display:grid;place-items:center;text-align:center;pointer-events:none}
+.gl div{font-size:clamp(9px,.95vw,11.5px);letter-spacing:.14em;text-transform:uppercase;color:#cfe3ff;text-shadow:0 0 14px #031a46}.gl b{display:block;font-size:clamp(11px,1.35vw,16px);color:#fff;letter-spacing:.08em}
+.panel{position:absolute;z-index:3;right:2.6%;top:13%;width:30%;min-width:270px;padding:14px 16px;border:1px solid rgba(110,180,255,.55);border-radius:14px;background:linear-gradient(160deg,rgba(18,52,120,.55),rgba(5,18,48,.82));backdrop-filter:blur(6px);box-shadow:0 0 34px rgba(40,130,255,.3),inset 0 0 20px rgba(80,160,255,.1);transform:perspective(1300px) rotateY(-11deg) rotateZ(-1.5deg);transform-origin:right center}
+.ph{display:flex;justify-content:space-between;align-items:center;font-size:10.5px;letter-spacing:.16em;text-transform:uppercase;color:#8fc0ff;margin-bottom:10px}.ph svg{width:54px;height:16px}
+.g{display:flex;gap:12px;align-items:center;padding-bottom:10px;border-bottom:1px solid rgba(110,180,255,.25);margin-bottom:10px}
+.gauge{position:relative;width:84px;height:84px;flex:none}.gauge svg{width:100%;height:100%}.gauge circle.f{transition:stroke-dasharray 1.4s cubic-bezier(.2,.8,.2,1)}
+.gv{position:absolute;inset:0;display:grid;place-content:center;text-align:center}.gv b{font-size:17px;line-height:1}.gv small{font-size:7px;letter-spacing:.1em;text-transform:uppercase;color:#9cc0ff;max-width:56px;margin:2px auto 0;line-height:1.2}
+.gt{font-size:12.5px;color:#d6e6ff;line-height:1.4}
+.nums{display:flex;flex-wrap:wrap;gap:8px 20px}.nums div b{display:block;font-size:clamp(22px,2.9vw,38px);line-height:1.05;font-weight:800;text-shadow:0 0 16px rgba(80,160,255,.5)}.nums div span{font-size:11px;letter-spacing:.06em;text-transform:uppercase;color:#9cbcf0}
+.red{color:#ff7a86}.grn{color:#4ff0b0}
+.split{display:flex;height:11px;border-radius:3px;overflow:hidden;margin:12px 0 4px;gap:2px}.split i{display:block;transition:width 1.3s}.split .gr{background:linear-gradient(90deg,#1faa73,#4ff0b0)}.split .rd{background:linear-gradient(90deg,#ff5a6a,#ff8a8a)}.sl{display:flex;justify-content:space-between;font-size:10.5px;color:#a9c4f5}
+.bars{display:grid;gap:5px}.row{display:grid;grid-template-columns:92px 1fr 44px;align-items:center;gap:8px;font-size:11.5px}
+.row i{display:block;height:10px;border-radius:3px;background:#ff7a86;width:0;transition:width 1.3s cubic-bezier(.2,.8,.2,1)}.row i.g{background:#6f86b8}.row i.o{background:#4ff0b0}.row em{font-style:normal;text-align:right;font-weight:600}
+ol{margin:0;padding-left:18px;font-size:12.5px;display:grid;gap:6px}.sub{font-size:12px;color:#bcd0f7;margin-top:10px}
+.hud{position:absolute;z-index:3;left:2.5%;bottom:4%;width:24%;min-width:210px;padding:10px 14px;background:rgba(8,28,66,.75);border:1px solid rgba(110,180,255,.6);clip-path:polygon(12px 0,100% 0,100% calc(100% - 12px),calc(100% - 12px) 100%,0 100%,0 12px);font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:#cfe3ff}
+.hud i{display:block;height:5px;background:#12326a;border-radius:3px;margin:8px 0 6px;position:relative}.hud u{display:block;height:100%;width:0;background:linear-gradient(90deg,#2d8cff,#6fd8ff);border-radius:3px;text-decoration:none;position:relative}.hud u:after{content:"";position:absolute;right:-4px;top:-2px;width:9px;height:9px;border-radius:50%;background:#bfe6ff;box-shadow:0 0 10px #5cc0ff}.hud em{font-style:normal;color:#7fa9f0;font-size:10.5px}
+.cap{position:absolute;z-index:3;left:31%;bottom:5%;width:40%;font-size:13.5px;color:#d2e1ff}
+.scene>*{animation:in .7s both}@keyframes in{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+.ctl{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-top:12px}
+button{font:inherit;font-size:14px;padding:8px 14px;border:1px solid #c9d1e4;border-radius:8px;background:#fff;color:#1d2228;cursor:pointer}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]) button{background:#1e2328;color:#e8eaed;border-color:#2d343b}}
+button:focus-visible{outline:2px solid #3b8cff;outline-offset:2px}.dots{display:flex;gap:6px;margin-left:auto}.dots b{width:9px;height:9px;border-radius:50%;background:#b8c1d6;cursor:pointer}.dots b.on{background:#2d8cff}
+@media(max-width:860px){.stage{aspect-ratio:auto;min-height:0;padding:16px 14px 16px;display:flex;flex-direction:column;gap:12px}.hdr,#sigs,.gl,.panel,.hud,.cap{position:static;transform:none;width:auto;min-width:0}.hdr{margin:0}
+#sigs{display:grid;grid-template-columns:1fr 1fr;gap:8px;pointer-events:auto}.sig{position:static;transform:none}.sig span{font-size:10.5px}.sig s{width:28px;height:28px;font-size:12px}
+.gl{height:230px}.panel{transform:none}.hud{margin-top:0}.cap{font-size:13px}}
+@media(prefers-reduced-motion:reduce){.scene>*{animation:none}}
+</style></head><body><main>
+<div class="top"><b>The $41.6M question</b><span>An RCM claims denial story · 120,000 synthetic claims, 2021&ndash;2024</span></div>
+<div class="stage" id="st"><canvas id="cv"></canvas>
+<div class="hdr"><div class="k" id="kk"></div><h1 id="tt"></h1></div>
+<div id="sigs"></div><div class="gl" id="gl"><div><b>Analytics engine</b>Neural network of claims</div></div>
+<div class="panel" id="pn"></div>
+<div class="hud"><span id="pk"></span><i><u id="pb"></u></i><em id="pc"></em></div><div class="cap" id="cp"></div></div>
+<div class="ctl"><button id="pl">Pause</button><button id="pv">Back</button><button id="nx">Next</button><button id="nr">Narration: off</button><div class="dots" id="dt"></div></div>
+</main><script>
+const SIG=[['Claim volume','\u25A6'],['Payer type','\u25C6'],['Prior auth','\u271A'],['Eligibility','\u2726'],['Coding & docs','\u25B2'],['Submission timing','\u25CF'],['Denial reasons','\u2B22']];
+const S=[
+{k:'The question',t:'Where does $74.1M in denied claims go?',nums:[[120000,'','',0,'claims analysed'],[33664,'','',0,'denied'],[28.1,'','%',1,'denial rate']],sub:'Revenue cycle teams lose money when claims are denied. This story follows the dollars.',n:'We analysed one hundred twenty thousand healthcare claims. Over thirty three thousand were denied.',g:[0,1,2,3,4,5,6],gauge:[28.1,'denial rate']},
+{k:'The cost',t:'Most denied money never comes back',nums:[[74.1,'$','M',1,'denied'],[32.5,'$','M',1,'estimated recoverable','grn'],[41.6,'$','M',1,'lost for good','red']],sub:'Only 43.8% of denied dollars can be recovered, according to the dataset\u2019s own estimates.',n:'Seventy four million dollars was denied. Only thirty two and a half million can be recovered. Forty one point six million is lost.',g:[6],gauge:[43.8,'recoverable ratio'],split:[43.8,56.2]},
+{k:'The cause',t:'74% of the loss comes from operational errors',bars:[['Auth missing',8.1,'$','M'],['Eligibility',6.5,'$','M'],['Duplicate',5.9,'$','M'],['Timely filing',4.8,'$','M'],['Coding error',4.1,'$','M'],['Bundling',1.3,'$','M'],['Medical necessity*',10.8,'$','M','g']],sub:'Lost revenue by denial category. Operational errors total $30.8M. *Medical necessity is clinical, so it is not counted as operational.',n:'Seventy four percent of the loss, thirty point eight million dollars, comes from operational errors that a process can prevent.',g:[2,3,4,5,6],gauge:[74,'operational share']},
+{k:'The biggest culprit',t:'Missing prior authorization',vs:[[70.9,'denied when auth was missing','red'],[21.2,'denied when auth was obtained','grn']],sub:'Auth missing alone loses $8.1M, and only 41% of it can be recovered.',n:'When prior authorization is missing, seventy one percent of claims are denied. With authorization, only twenty one percent. Missing auth loses eight point one million dollars.',g:[2],gauge:[70.9,'denied, auth missing']},
+{k:'Fix or fight',t:'Some denials can be won back. Others cannot.',bars:[['Coding error',75,'','%','o'],['Bundling',63,'','%','o'],['Auth missing',41,'','%'],['Eligibility',28,'','%'],['Duplicate',0,'','%'],['Timely filing',0,'','%']],sub:'Estimated recovery rate by category. Coding errors can be corrected and resubmitted.',n:'Coding errors are fixable, with seventy five percent recovered. Duplicates and late filings recover nothing.',g:[4,6],gauge:[75,'coding recovery']},
+{k:'The no-return zone',t:'$10.7M lost with zero recovery',nums:[[5.9,'$','M',1,'duplicate claims','red'],[4.8,'$','M',1,'timely filing','red'],[0,'','%',0,'recovered','red']],sub:'Both are fully preventable with a duplicate check and a filing-deadline tracker.',n:'Duplicate claims and late filings lost ten point seven million dollars, with nothing recovered. Both are preventable.',g:[5],gauge:[0,'recovered']},
+{k:'What to fix first',t:'Four controls that stop the leak',list:['Verify prior authorization before the service is scheduled','Check eligibility at registration, before the visit','Run a duplicate-claim check before submission','Track timely-filing deadlines, and review coding on rejected claims'],sub:'Illustration: preventing just 10% of operational loss would protect about $3.1M.',n:'Four controls: authorization before service, eligibility at registration, a duplicate check, and a filing deadline tracker.',g:[2,3,4,5],gauge:[10,'illustrative prevention']},
+{k:'Behind the story',t:'Built as a Power BI model and an interactive web dashboard',list:['Power BI model with measures for denial rate, recovery and benchmarks','Web report with Overview, KPI Essentials, Operations, Quality and Denials pages','Data is synthetic (Kaggle healthcare claims), so figures are illustrative'],sub:'Thanks for watching.',n:'This story was built with a Power BI model and an interactive web dashboard. The data is synthetic.',g:[0,1,2,3,4,5,6]}];
+const $=i=>document.getElementById(i),fmt=(v,f)=>v.toLocaleString('en-US',{minimumFractionDigits:f,maximumFractionDigits:f}),RM=matchMedia('(prefers-reduced-motion:reduce)').matches;
+let i=0,play=true,tm,nar=false,D=9000,act=[],M=false;
+$('sigs').innerHTML=SIG.map(s=>'<div class="sig"><span>'+s[0]+'</span><s>'+s[1]+'</s></div>').join('');
+$('dt').innerHTML=S.map((_,j)=>'<b data-j="'+j+'"></b>').join('');
+function count(el){const v=+el.dataset.v,f=+el.dataset.f,p=el.dataset.p,s=el.dataset.s,t0=performance.now();if(RM){el.textContent=p+fmt(v,f)+s;return}(function st(t){const x=Math.min(1,(t-t0)/1200),e=1-Math.pow(1-x,3);el.textContent=p+fmt(v*e,f)+s;if(x<1)requestAnimationFrame(st)})(t0)}
+function show(n){i=(n+S.length)%S.length;const c=S[i];act=c.g;$('kk').textContent=(i+1)+' / '+S.length+' \u00B7 '+c.k;$('tt').textContent=c.t;
+let h='<div class="ph"><span>Insight \u00B7 Predictive analysis</span><svg viewBox="0 0 54 16"><polyline fill="none" stroke="#4fd0ff" stroke-width="1.5" points="0,12 8,9 15,11 24,5 32,8 40,3 54,6"/></svg></div>';
+if(c.gauge){h+='<div class="g"><div class="gauge"><svg viewBox="0 0 100 100"><defs><linearGradient id="gg" x1="0" x2="1"><stop offset="0" stop-color="#2de2d0"/><stop offset="1" stop-color="#3da5ff"/></linearGradient></defs><circle cx="50" cy="50" r="40" fill="none" stroke="#11305f" stroke-width="9"/><circle class="f" cx="50" cy="50" r="40" fill="none" stroke="url(#gg)" stroke-width="9" stroke-linecap="'+(c.gauge[0]<1?'butt':'round')+'" pathLength="100" stroke-dasharray="0 100" data-g="'+c.gauge[0]+'" transform="rotate(-90 50 50)"/></svg><div class="gv"><b data-v="'+c.gauge[0]+'" data-p="" data-s="%" data-f="'+(c.gauge[0]%1?1:0)+'">0</b><small>'+c.gauge[1]+'</small></div></div><div class="gt">'+c.sub+'</div></div>'}
+if(c.nums)h+='<div class="nums">'+c.nums.map(a=>'<div><b class="'+(a[5]||'')+'" data-v="'+a[0]+'" data-p="'+a[1]+'" data-s="'+a[2]+'" data-f="'+a[3]+'">0</b><span>'+a[4]+'</span></div>').join('')+'</div>';
+if(c.vs)h+='<div class="nums">'+c.vs.map(a=>'<div><b class="'+a[2]+'" data-v="'+a[0]+'" data-p="" data-s="%" data-f="1">0</b><span>'+a[1]+'</span></div>').join('')+'</div>';
+if(c.split)h+='<div class="split"><i class="gr" style="width:0" data-sw="'+c.split[0]+'"></i><i class="rd" style="width:0" data-sw="'+c.split[1]+'"></i></div><div class="sl"><span>'+c.split[0]+'% recoverable</span><span>'+c.split[1]+'% lost</span></div>';
+if(c.bars){const m=Math.max(...c.bars.map(b=>b[1]))||1;h+='<div class="bars">'+c.bars.map(b=>'<div class="row"><span>'+b[0]+'</span><i class="'+(b[4]||'')+'" data-w="'+(100*b[1]/m)+'"></i><em>'+b[2]+b[1]+b[3]+'</em></div>').join('')+'</div>'}
+if(c.list)h+='<ol>'+c.list.map(x=>'<li>'+x+'</li>').join('')+'</ol>';
+if(!c.gauge)h+='<div class="sub">'+c.sub+'</div>';$('pn').innerHTML='<div class="scene">'+h+'</div>';$('cp').textContent=c.n;$('pk').textContent='Analysing: '+c.k;$('pc').textContent='Scene '+(i+1)+' of '+S.length;
+document.querySelectorAll('[data-v]').forEach(count);
+setTimeout(()=>{document.querySelectorAll('i[data-w]').forEach(e=>e.style.width=e.dataset.w+'%');document.querySelectorAll('i[data-sw]').forEach(e=>e.style.width='calc('+e.dataset.sw+'% - 1px)');document.querySelectorAll('circle[data-g]').forEach(e=>e.setAttribute('stroke-dasharray',Math.max(+e.dataset.g,.01)+' 100'))},80);
+document.querySelectorAll('.sig').forEach((e,j)=>e.classList.toggle('on',act.includes(j)));document.querySelectorAll('#dt b').forEach((b,j)=>b.classList.toggle('on',j==i));
+const pb=$('pb');pb.style.transition='none';pb.style.width='0';if(play)requestAnimationFrame(()=>requestAnimationFrame(()=>{pb.style.transition='width '+D+'ms linear';pb.style.width='100%'}));
+if(nar&&'speechSynthesis' in window){speechSynthesis.cancel();speechSynthesis.speak(new SpeechSynthesisUtterance(c.n))}
+clearTimeout(tm);if(play)tm=setTimeout(()=>show(i+1),D);requestAnimationFrame(layout)}
+$('pl').onclick=()=>{play=!play;$('pl').textContent=play?'Pause':'Play';show(i)};
+$('pv').onclick=()=>show(i-1);$('nx').onclick=()=>show(i+1);
+$('nr').onclick=()=>{nar=!nar;$('nr').textContent='Narration: '+(nar?'on':'off');if(!nar&&'speechSynthesis' in window)speechSynthesis.cancel();else show(i)};
+$('dt').onclick=e=>{if(e.target.dataset.j)show(+e.target.dataset.j)};
+document.addEventListener('keydown',e=>{if(e.key=='ArrowRight')show(i+1);if(e.key=='ArrowLeft')show(i-1);if(e.key==' '){e.preventDefault();$('pl').click()}});
+// ---- canvas: arc of signals, rotating neural globe, beam to insight panel ----
+const cv=$('cv'),cx=cv.getContext('2d');let W=0,H=0,SP=[],C={x:0,y:0,r:80},RA=240,T={x:0,y:0},SN=[],SE=[],P=[];
+function sphere(){const n=M?44:72;SN=[];for(let k=0;k<n;k++){const y=1-2*(k+.5)/n,r=Math.sqrt(1-y*y),th=k*2.39996;SN.push([r*Math.cos(th),y,r*Math.sin(th)])}SE=[];for(let a=0;a<n;a++)for(let b=a+1;b<n;b++){const d=Math.hypot(SN[a][0]-SN[b][0],SN[a][1]-SN[b][1],SN[a][2]-SN[b][2]);if(d<(n>60?.62:.8))SE.push([a,b])}}
+function layout(){const st=$('st').getBoundingClientRect(),dpr=Math.min(2,devicePixelRatio||1),nm=matchMedia('(max-width:860px)').matches,gl=$('gl');W=st.width;H=st.height;cv.width=W*dpr;cv.height=H*dpr;cx.setTransform(dpr,0,0,dpr,0,0);
+if(nm!=M||!SN.length){M=nm;sphere()}
+if(!M){C.x=W*.5;C.y=H*.5;C.r=Math.min(W*.11,H*.2);RA=Math.min(W*.245,H*.45);gl.style.cssText='left:'+(C.x-C.r)+'px;top:'+(C.y-C.r)+'px;width:'+C.r*2+'px;height:'+C.r*2+'px';
+document.querySelectorAll('.sig').forEach((e,k)=>{const a=Math.PI+(3-k)/3*.72;e.style.left=(C.x+RA*Math.cos(a)+17)+'px';e.style.top=(C.y+RA*Math.sin(a))+'px'})}
+else{gl.style.cssText='';document.querySelectorAll('.sig').forEach(e=>{e.style.left='';e.style.top=''});const g=gl.getBoundingClientRect();C.x=W/2;C.y=g.top-st.top+g.height/2;C.r=Math.min(W*.2,95)}
+const p=$('pn').getBoundingClientRect();T=M?{x:W/2,y:p.top-st.top}:{x:p.left-st.left+6,y:p.top-st.top+p.height/2};
+SP=[...document.querySelectorAll('.sig s')].map(e=>{const r=e.getBoundingClientRect();return{x:r.left-st.left+r.width/2,y:r.top-st.top+r.height/2}});if(RM)frame(0)}
+function bz(a,b,c,t){const u=1-t;return{x:u*u*a.x+2*u*t*b.x+t*t*c.x,y:u*u*a.y+2*u*t*b.y+t*t*c.y}}
+function frame(ts){if(!W||!SP.length){if(!RM)requestAnimationFrame(frame);return}cx.clearRect(0,0,W,H);const t=ts/1000;
+cx.lineWidth=1;[1.5,1.95,2.5].forEach((m,k)=>{cx.strokeStyle='rgba(90,160,255,'+(.17-k*.045)+')';cx.beginPath();cx.arc(C.x,C.y,C.r*m,0,6.283);cx.stroke()});
+cx.strokeStyle='rgba(120,200,255,.26)';[[.55,1.4],[-.5,1.32]].forEach(o=>{cx.beginPath();cx.ellipse(C.x,C.y,C.r*o[1],C.r*o[1]*.36,o[0],0,6.283);cx.stroke()});
+if(!M){cx.strokeStyle='rgba(120,195,255,.6)';cx.lineWidth=1.6;cx.beginPath();cx.arc(C.x,C.y,RA,Math.PI-.85,Math.PI+.85);cx.stroke();cx.strokeStyle='rgba(100,170,255,.22)';cx.lineWidth=1;cx.beginPath();cx.arc(C.x,C.y,RA*1.13,Math.PI-.9,Math.PI+.9);cx.stroke()}
+SP.forEach((s,j)=>{const on=act.includes(j);cx.strokeStyle=on?'rgba(90,185,255,.7)':'rgba(80,140,230,.16)';cx.lineWidth=on?1.5:1;cx.beginPath();cx.moveTo(s.x,s.y);cx.quadraticCurveTo((s.x+C.x)/2,s.y,C.x-C.r*.95,C.y+(s.y-C.y)*.3);cx.stroke()});
+const g=cx.createRadialGradient(C.x,C.y,C.r*.2,C.x,C.y,C.r*1.25);g.addColorStop(0,'rgba(70,160,255,.38)');g.addColorStop(.75,'rgba(40,110,255,.16)');g.addColorStop(1,'rgba(40,100,255,0)');cx.fillStyle=g;cx.beginPath();cx.arc(C.x,C.y,C.r*1.25,0,6.283);cx.fill();
+cx.strokeStyle='rgba(140,210,255,.55)';cx.lineWidth=1.3;cx.beginPath();cx.arc(C.x,C.y,C.r,0,6.283);cx.stroke();
+const ca=Math.cos(t*.25),sa=Math.sin(t*.25),pr=SN.map(p=>[C.x+(p[0]*ca+p[2]*sa)*C.r,C.y+p[1]*C.r,-p[0]*sa+p[2]*ca]);cx.lineWidth=.8;
+SE.forEach(e=>{const a=pr[e[0]],b=pr[e[1]],d=(a[2]+b[2])/2;cx.strokeStyle='rgba(130,205,255,'+(.07+.3*(d+1)/2)+')';cx.beginPath();cx.moveTo(a[0],a[1]);cx.lineTo(b[0],b[1]);cx.stroke()});
+pr.forEach(p=>{const d=(p[2]+1)/2;cx.fillStyle='rgba(175,228,255,'+(.25+.75*d)+')';cx.beginPath();cx.arc(p[0],p[1],1.1+1.7*d,0,6.283);cx.fill()});
+const bg=cx.createLinearGradient(C.x+C.r,C.y,T.x,T.y);bg.addColorStop(0,'rgba(140,220,255,.9)');bg.addColorStop(1,'rgba(60,150,255,.25)');cx.strokeStyle=bg;cx.lineWidth=2;cx.shadowColor='#3da5ff';cx.shadowBlur=10;cx.beginPath();cx.moveTo(C.x+C.r*.9,C.y);cx.lineTo(T.x,T.y);cx.stroke();cx.shadowBlur=0;
+if(!RM){if(P.length<150)act.forEach(j=>{if(Math.random()<.35)P.push({j,t:0,ph:0,v:.006+Math.random()*.006,o:(Math.random()-.5)*C.r*.5})});
+P=P.filter(p=>{p.t+=p.v;if(p.t>=1){if(p.ph==0){p.ph=1;p.t=0;p.v*=1.4}else return false}let q;if(p.ph==0){const s=SP[p.j];q=bz(s,{x:(s.x+C.x)/2,y:s.y},{x:C.x,y:C.y+p.o},p.t)}else q=bz({x:C.x,y:C.y+p.o*(1-p.t)},{x:(C.x+T.x)/2,y:(C.y+T.y)/2},T,p.t);
+cx.fillStyle=p.ph?'rgba(120,240,220,.95)':'rgba(130,200,255,.95)';cx.shadowColor='#3da5ff';cx.shadowBlur=8;cx.beginPath();cx.arc(q.x,q.y,2,0,6.283);cx.fill();return true});cx.shadowBlur=0;requestAnimationFrame(frame)}}
+addEventListener('resize',layout);new ResizeObserver(layout).observe($('st'));
+show(0);if(!RM)requestAnimationFrame(frame);
+</script></body></html>
